@@ -498,7 +498,14 @@ def main():
         {"version": "NTL 0732", "score": 0.724, "date": "11-27", "tag": "Shakeup Guard", "desc": "0730からハードem-dash除外解除: 0.724（-0.001のみでPrivate保険候補として有力）"},
         {"version": "NTL 0733 / 0735 / 0736", "score": 0.725, "date": "11-27", "tag": "0.725 Plateau", "desc": "alpha 0.50(0.725) / alpha 0.60(0.725) / alpha 0.50 NoEm(0.725): 0.725安定再現＋NoEm無劣化確認"},
         {"version": "NTL 0737", "score": 0.730, "target": 0.732, "date": "11-28", "tag": "0.730 Peak (#137)", "desc": "Rohan 0.730 (alpha 0.50 + 30-40%末尾 +0.10 marginal ramp): 自己ベスト 0.730 (+0.005 / #137)"},
-        {"version": "NTL 0738", "score": 0.727, "date": "11-28", "tag": "0.727", "desc": "Areeb Ali 0.729 The Model Lineup (lightningv08 V52再現): 0.727"}
+        {"version": "NTL 0738", "score": 0.727, "date": "11-28", "tag": "0.727", "desc": "Areeb Ali 0.729 The Model Lineup (lightningv08 V52再現): 0.727"},
+        {"version": "NTL 0739", "score": 0.728, "date": "11-29", "tag": "Shakeup Guard", "desc": "0737 (0.730) からハード em-dash->Gemini Veto 除去: 0.728 (Private保険候補)"},
+        {"version": "NTL 0740", "score": 0.729, "date": "11-29", "tag": "0.729", "desc": "ozertuu 0.730+ (PB115 LR+LGB+RBF-SVC + alpha 0.55->0.65 ramp): 0.729着地"},
+        {"version": "NTL 0741", "score": 0.729, "date": "11-29", "tag": "0.729", "desc": "0737 + dennis6886 Sibling Odds クリップ縮小 (±3.0->±2.5): 0.729"},
+        {"version": "NTL 0742", "score": 0.730, "date": "11-29", "tag": "0.730 Tie", "desc": "0737 + mzishran V10 句読点衝突解決 (em-dash x curly quote): 0.730 (PBタイ)"},
+        {"version": "NTL 0743", "score": None, "date": "11-30", "tag": "Pending", "desc": "0739 (No-Em-Veto) + Sibling Odds ±2.5 クリップ (二重Private保険, 評価中)"},
+        {"version": "NTL 0744", "score": None, "date": "11-30", "tag": "Pending", "desc": "0742 + ozertuu v98 Non-GLM Sinkhorn (w=0.25, rho=0.50, mirror2切替, 評価中)"},
+        {"version": "NTL 0745", "score": None, "date": "11-30", "tag": "Pending", "desc": "0742 + mzishran V12 対立強度に応じた後半ランプ減衰 (mirror2切替, 評価中)"}
     ]
 
     # 4. Architecture comparison matrix
@@ -548,7 +555,14 @@ def main():
         {"version": "NTL 0732 (C-2)", "track": "Track 1", "score": "0.724", "data_pool": "0730 (No em-dash veto)", "deberta": "comp_stack OFF + Hybrid 0.35", "pairwise_ab": "ATLAS V9", "sibling_style": "em-dash->Gemini除外のみ解除", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【Private保険: 0.724】Ref: 58944407 (0.725比 -0.001のみ)"},
         {"version": "NTL 0733 / 0735 / 0736", "track": "Track 1", "score": "0.725", "data_pool": "0730 + alpha 0.50 / 0.60 / NoEm", "deberta": "comp_stack OFF + Hybrid 0.50/0.60", "pairwise_ab": "ATLAS V9", "sibling_style": "alpha調整 + NoEm検証", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.725再現】Ref: 58976193/58982379/58982384 (NoEmでも0.725維持)"},
         {"version": "NTL 0737 (Ramp)", "track": "Track 1", "score": "0.730", "data_pool": "0733 + 30-40% Queue Ramp", "deberta": "comp_stack OFF + alpha 0.50->0.60", "pairwise_ab": "ATLAS V9", "sibling_style": "末尾+0.10 marginal ramp + Sibling Odds", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【現自己ベスト: 0.730 (#137)】Ref: 58997644 (+0.005 / 銀圏上位)"},
-        {"version": "NTL 0738 (Lineup)", "track": "Track 2", "score": "0.727", "data_pool": "Areeb Ali 0.729 (lv08 V52)", "deberta": "comp_stack OFF + GSQ3", "pairwise_ab": "ATLAS V9", "sibling_style": "PB115 + Sibling Odds", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.727着地】Ref: 58997654"}
+        {"version": "NTL 0738 (Lineup)", "track": "Track 2", "score": "0.727", "data_pool": "Areeb Ali 0.729 (lv08 V52)", "deberta": "comp_stack OFF + GSQ3", "pairwise_ab": "ATLAS V9", "sibling_style": "PB115 + Sibling Odds", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.727着地】Ref: 58997654"},
+        {"version": "NTL 0739 (NoEm)", "track": "Track 1", "score": "0.728", "data_pool": "0737 (No em-dash veto)", "deberta": "comp_stack OFF + alpha 0.50->0.60", "pairwise_ab": "ATLAS V9", "sibling_style": "em-dash Veto除去 + Sibling Odds", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【Private保険: 0.728】Ref: 59077477"},
+        {"version": "NTL 0740 (ozertuu)", "track": "Track 2", "score": "0.729", "data_pool": "ozertuu 0.730+ (LR+LGB+SVC)", "deberta": "comp_stack OFF + alpha 0.55->0.65", "pairwise_ab": "ATLAS V9", "sibling_style": "PB115 3モデル + Sibling Odds", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.729着地】Ref: 59078146"},
+        {"version": "NTL 0741 (Clip2.5)", "track": "Track 1", "score": "0.729", "data_pool": "0737 + Sibling Clip +-2.5", "deberta": "comp_stack OFF + alpha 0.50->0.60", "pairwise_ab": "ATLAS V9", "sibling_style": "Sibling Odds clip +-2.5", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.729着地】Ref: 59094263"},
+        {"version": "NTL 0742 (Conflict)", "track": "Track 1", "score": "0.730", "data_pool": "0737 + mzishran V10 Conflict", "deberta": "comp_stack OFF + alpha 0.50->0.60", "pairwise_ab": "ATLAS V9", "sibling_style": "em-dash x curly quote 調停", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.730 PBタイ】Ref: 59102632"},
+        {"version": "NTL 0743 (Guard+)", "track": "Track 1", "score": "Pending", "data_pool": "0739 + Sibling Clip +-2.5", "deberta": "comp_stack OFF + alpha 0.50->0.60", "pairwise_ab": "ATLAS V9", "sibling_style": "NoEm + Sibling Clip +-2.5", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【評価中】Ref: 59127761 (二重Private保険)"},
+        {"version": "NTL 0744 (Sinkhorn)", "track": "Track 2", "score": "Pending", "data_pool": "0742 + Non-GLM Sinkhorn", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "Non-GLM Sinkhorn (w=0.25, rho=0.50)", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35 + NG0.25", "highlight": "【評価中】Ref: 59132411 (ozertuu v98移植)"},
+        {"version": "NTL 0745 (V12Ramp)", "track": "Track 1", "score": "Pending", "data_pool": "0742 + V12 Disagreement Ramp", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "対立強度に応じた後半ランプ減衰", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【評価中】Ref: 59132417 (mzishran V12移植)"}
     ]
 
     # 5. Extract Markdown Reports

@@ -1,29 +1,73 @@
 {
-  "updated_at": "2026-11-28 12:58:36 JST",
+  "updated_at": "2026-11-30 11:40:33 JST",
   "competition": {
     "name": "Name That LLM",
-    "total_teams": 7295,
-    "my_rank": 137,
+    "total_teams": 7457,
+    "my_rank": 156,
     "my_score": 0.73,
     "medal": "Silver",
-    "top_percent": 1.88,
-    "gold_cutoff": 0.765,
-    "silver_cutoff": 0.728,
-    "silver_rank_cutoff": 364,
-    "bronze_cutoff": 0.724,
-    "bronze_rank_cutoff": 729,
-    "quota_remaining": 5,
+    "top_percent": 2.09,
+    "gold_cutoff": 0.773,
+    "silver_cutoff": 0.729,
+    "silver_rank_cutoff": 372,
+    "bronze_cutoff": 0.728,
+    "bronze_rank_cutoff": 745,
+    "quota_remaining": 3,
     "clusters": {
-      "ge_0698": 2044,
-      "ge_0700": 2027,
-      "ge_0702": 1922,
-      "ge_0705": 1632,
-      "ge_0710": 1549,
-      "ge_0750": 37
+      "ge_0698": 2181,
+      "ge_0700": 2165,
+      "ge_0702": 2066,
+      "ge_0705": 1799,
+      "ge_0710": 1720,
+      "ge_0750": 45
     }
   },
-  "running_submission": null,
-  "active_runs": [],
+  "running_submission": {
+    "ref": 59132417,
+    "version": "NTL 0745",
+    "track": "Baseline / Pipeline",
+    "description": "NTL 0745 (Candidate 2): 0742 (0.730) + mzishran V12 weaker-margin disagreement ramp",
+    "params": "NTL 0745 (Candidate 2): 0742 (0.730) + mzishran V12 weaker-margin disagreement ramp",
+    "submitted_at": "2026-11-30 10:29:54",
+    "status": "PENDING",
+    "target_score": "0.705+ (Silver Cliff)",
+    "estimated_completion": "~8-9h from submit"
+  },
+  "active_runs": [
+    {
+      "ref": 59132417,
+      "version": "NTL 0745",
+      "track": "Baseline / Pipeline",
+      "description": "NTL 0745 (Candidate 2): 0742 (0.730) + mzishran V12 weaker-margin disagreement ramp",
+      "params": "NTL 0745 (Candidate 2): 0742 (0.730) + mzishran V12 weaker-margin disagreement ramp",
+      "submitted_at": "2026-11-30 10:29:54",
+      "status": "PENDING",
+      "target_score": "0.705+ (Silver Cliff)",
+      "estimated_completion": "~8-9h from submit"
+    },
+    {
+      "ref": 59132411,
+      "version": "NTL 0744",
+      "track": "Baseline / Pipeline",
+      "description": "NTL 0744 (Candidate 1): 0742 (0.730) + ozertuu v98 Non-GLM Sinkhorn (w=0.25, rho=0.50)",
+      "params": "NTL 0744 (Candidate 1): 0742 (0.730) + ozertuu v98 Non-GLM Sinkhorn (w=0.25, rho=0.50)",
+      "submitted_at": "2026-11-30 10:29:48",
+      "status": "PENDING",
+      "target_score": "0.705+ (Silver Cliff)",
+      "estimated_completion": "~8-9h from submit"
+    },
+    {
+      "ref": 59127761,
+      "version": "NTL 0743",
+      "track": "Baseline / Pipeline",
+      "description": "NTL 0743 (Private Guard+): 0739 (No-Em-Veto 0.728) + Sibling Odds clip +-2.5",
+      "params": "NTL 0743 (Private Guard+): 0739 (No-Em-Veto 0.728) + Sibling Odds clip +-2.5",
+      "submitted_at": "2026-11-30 08:48:25",
+      "status": "PENDING",
+      "target_score": "0.705+ (Silver Cliff)",
+      "estimated_completion": "~8-9h from submit"
+    }
+  ],
   "timeline": [
     {
       "version": "V28",
@@ -438,9 +482,107 @@
       "date": "11-28",
       "tag": "0.727",
       "desc": "Areeb Ali 0.729 The Model Lineup (lightningv08 V52再現): 0.727"
+    },
+    {
+      "version": "NTL 0739",
+      "score": 0.728,
+      "date": "11-29",
+      "tag": "Shakeup Guard",
+      "desc": "0737 (0.730) からハード em-dash->Gemini Veto 除去: 0.728 (Private保険候補)"
+    },
+    {
+      "version": "NTL 0740",
+      "score": 0.729,
+      "date": "11-29",
+      "tag": "0.729",
+      "desc": "ozertuu 0.730+ (PB115 LR+LGB+RBF-SVC + alpha 0.55->0.65 ramp): 0.729着地"
+    },
+    {
+      "version": "NTL 0741",
+      "score": 0.729,
+      "date": "11-29",
+      "tag": "0.729",
+      "desc": "0737 + dennis6886 Sibling Odds クリップ縮小 (±3.0->±2.5): 0.729"
+    },
+    {
+      "version": "NTL 0742",
+      "score": 0.73,
+      "date": "11-29",
+      "tag": "0.730 Tie",
+      "desc": "0737 + mzishran V10 句読点衝突解決 (em-dash x curly quote): 0.730 (PBタイ)"
+    },
+    {
+      "version": "NTL 0743",
+      "score": null,
+      "date": "11-30",
+      "tag": "Pending",
+      "desc": "0739 (No-Em-Veto) + Sibling Odds ±2.5 クリップ (二重Private保険, 評価中)"
+    },
+    {
+      "version": "NTL 0744",
+      "score": null,
+      "date": "11-30",
+      "tag": "Pending",
+      "desc": "0742 + ozertuu v98 Non-GLM Sinkhorn (w=0.25, rho=0.50, mirror2切替, 評価中)"
+    },
+    {
+      "version": "NTL 0745",
+      "score": null,
+      "date": "11-30",
+      "tag": "Pending",
+      "desc": "0742 + mzishran V12 対立強度に応じた後半ランプ減衰 (mirror2切替, 評価中)"
     }
   ],
   "submissions": [
+    {
+      "ref": 59132417,
+      "date": "2026-11-30 10:29:54",
+      "status": "PENDING",
+      "score": null,
+      "description": "NTL 0745 (Candidate 2): 0742 (0.730) + mzishran V12 weaker-margin disagreement ramp"
+    },
+    {
+      "ref": 59132411,
+      "date": "2026-11-30 10:29:48",
+      "status": "PENDING",
+      "score": null,
+      "description": "NTL 0744 (Candidate 1): 0742 (0.730) + ozertuu v98 Non-GLM Sinkhorn (w=0.25, rho=0.50)"
+    },
+    {
+      "ref": 59127761,
+      "date": "2026-11-30 08:48:25",
+      "status": "PENDING",
+      "score": null,
+      "description": "NTL 0743 (Private Guard+): 0739 (No-Em-Veto 0.728) + Sibling Odds clip +-2.5"
+    },
+    {
+      "ref": 59102632,
+      "date": "2026-11-29 21:22:35",
+      "status": "COMPLETE",
+      "score": 0.73,
+      "description": "NTL 0742 (Candidate 2): 0737 (0.730) + mzishran V10 punctuation conflict resolution"
+    },
+    {
+      "ref": 59094263,
+      "date": "2026-11-29 17:44:57",
+      "status": "COMPLETE",
+      "score": 0.729,
+      "description": "NTL 0741 (Candidate 1): 0737 (0.730) + dennis6886 Sibling Odds clip +-2.5"
+    },
+    {
+      "ref": 59078146,
+      "date": "2026-11-29 10:16:44",
+      "status": "COMPLETE",
+      "score": 0.729,
+      "description": "NTL 0740 (Option 2): ozertuu 0.730+ (PB115 LR+LGB+RBF-SVC + alpha 0.55->0.65 ramp)"
+    },
+    {
+      "ref": 59077477,
+      "date": "2026-11-29 09:58:10",
+      "status": "COMPLETE",
+      "score": 0.728,
+      "description": "NTL 0739 (Shakeup Guard): 0737 (0.730) without hard em-dash->Gemini veto"
+    },
     {
       "ref": 58997654,
       "date": "2026-11-27 20:02:01",
@@ -531,55 +673,6 @@
       "status": "COMPLETE",
       "score": 0.719,
       "description": "NTL 0725 (Diff B): 0724 + argsort(-mass) (no likelihood_queue)"
-    },
-    {
-      "ref": 58857627,
-      "date": "2026-11-25 09:30:51",
-      "status": "COMPLETE",
-      "score": 0.717,
-      "description": "NTL 0724 (Diff A): 0723 (Sibling Odds + ozertuu Stage-3) + comp_stack (comp_w=0.15)"
-    },
-    {
-      "ref": 58813043,
-      "date": "2026-11-24 14:27:36",
-      "status": "COMPLETE",
-      "score": 0.717,
-      "description": "NTL 0723: 0719 (0.717 No-comp) + Sibling Odds + ozertuu V27 Stage-3"
-    },
-    {
-      "ref": 58806448,
-      "date": "2026-11-24 11:25:57",
-      "status": "COMPLETE",
-      "score": 0.698,
-      "description": "NTL 0722 v6: 0719 (0.717 No-comp) + prvsiyan Contrastive Qwen3-8B L24 (comp_w=0.12, run() fix)"
-    },
-    {
-      "ref": 58803640,
-      "date": "2026-11-24 10:03:20",
-      "status": "COMPLETE",
-      "score": null,
-      "description": "NTL 0722 v4: 0719 (0.717 No-comp) + prvsiyan Contrastive Qwen3-8B L24 (comp_w=0.12, comp_meta fix)"
-    },
-    {
-      "ref": 58796176,
-      "date": "2026-11-24 06:39:18",
-      "status": "COMPLETE",
-      "score": null,
-      "description": "NTL 0722: 0719 (0.717 No-comp) + prvsiyan Contrastive Qwen3-8B L24 (comp_w=0.12)"
-    },
-    {
-      "ref": 58749173,
-      "date": "2026-11-23 09:16:07",
-      "status": "COMPLETE",
-      "score": 0.711,
-      "description": "NTL 0721: 0719 (0.717 No-comp) + Native Q8 share 0.48 (vs 0.40)"
-    },
-    {
-      "ref": 58749169,
-      "date": "2026-11-23 09:16:02",
-      "status": "COMPLETE",
-      "score": 0.715,
-      "description": "NTL 0720: 0719 (0.717 No-comp) + GSQ 27B share 0.10 (vs 0.03)"
     }
   ],
   "architecture_matrix": [
@@ -1134,6 +1227,90 @@
       "atlas_margin": "0.35",
       "sinkhorn": "0.30 / Mix 0.35",
       "highlight": "【0.727着地】Ref: 58997654"
+    },
+    {
+      "version": "NTL 0739 (NoEm)",
+      "track": "Track 1",
+      "score": "0.728",
+      "data_pool": "0737 (No em-dash veto)",
+      "deberta": "comp_stack OFF + alpha 0.50->0.60",
+      "pairwise_ab": "ATLAS V9",
+      "sibling_style": "em-dash Veto除去 + Sibling Odds",
+      "atlas_margin": "0.35",
+      "sinkhorn": "0.30 / Mix 0.35",
+      "highlight": "【Private保険: 0.728】Ref: 59077477"
+    },
+    {
+      "version": "NTL 0740 (ozertuu)",
+      "track": "Track 2",
+      "score": "0.729",
+      "data_pool": "ozertuu 0.730+ (LR+LGB+SVC)",
+      "deberta": "comp_stack OFF + alpha 0.55->0.65",
+      "pairwise_ab": "ATLAS V9",
+      "sibling_style": "PB115 3モデル + Sibling Odds",
+      "atlas_margin": "0.35",
+      "sinkhorn": "0.30 / Mix 0.35",
+      "highlight": "【0.729着地】Ref: 59078146"
+    },
+    {
+      "version": "NTL 0741 (Clip2.5)",
+      "track": "Track 1",
+      "score": "0.729",
+      "data_pool": "0737 + Sibling Clip +-2.5",
+      "deberta": "comp_stack OFF + alpha 0.50->0.60",
+      "pairwise_ab": "ATLAS V9",
+      "sibling_style": "Sibling Odds clip +-2.5",
+      "atlas_margin": "0.35",
+      "sinkhorn": "0.30 / Mix 0.35",
+      "highlight": "【0.729着地】Ref: 59094263"
+    },
+    {
+      "version": "NTL 0742 (Conflict)",
+      "track": "Track 1",
+      "score": "0.730",
+      "data_pool": "0737 + mzishran V10 Conflict",
+      "deberta": "comp_stack OFF + alpha 0.50->0.60",
+      "pairwise_ab": "ATLAS V9",
+      "sibling_style": "em-dash x curly quote 調停",
+      "atlas_margin": "0.35",
+      "sinkhorn": "0.30 / Mix 0.35",
+      "highlight": "【0.730 PBタイ】Ref: 59102632"
+    },
+    {
+      "version": "NTL 0743 (Guard+)",
+      "track": "Track 1",
+      "score": "Pending",
+      "data_pool": "0739 + Sibling Clip +-2.5",
+      "deberta": "comp_stack OFF + alpha 0.50->0.60",
+      "pairwise_ab": "ATLAS V9",
+      "sibling_style": "NoEm + Sibling Clip +-2.5",
+      "atlas_margin": "0.35",
+      "sinkhorn": "0.30 / Mix 0.35",
+      "highlight": "【評価中】Ref: 59127761 (二重Private保険)"
+    },
+    {
+      "version": "NTL 0744 (Sinkhorn)",
+      "track": "Track 2",
+      "score": "Pending",
+      "data_pool": "0742 + Non-GLM Sinkhorn",
+      "deberta": "comp_stack OFF + mirror2",
+      "pairwise_ab": "ATLAS V9",
+      "sibling_style": "Non-GLM Sinkhorn (w=0.25, rho=0.50)",
+      "atlas_margin": "0.35",
+      "sinkhorn": "0.30 / Mix 0.35 + NG0.25",
+      "highlight": "【評価中】Ref: 59132411 (ozertuu v98移植)"
+    },
+    {
+      "version": "NTL 0745 (V12Ramp)",
+      "track": "Track 1",
+      "score": "Pending",
+      "data_pool": "0742 + V12 Disagreement Ramp",
+      "deberta": "comp_stack OFF + mirror2",
+      "pairwise_ab": "ATLAS V9",
+      "sibling_style": "対立強度に応じた後半ランプ減衰",
+      "atlas_margin": "0.35",
+      "sinkhorn": "0.30 / Mix 0.35",
+      "highlight": "【評価中】Ref: 59132417 (mzishran V12移植)"
     }
   ],
   "local_verification": {
