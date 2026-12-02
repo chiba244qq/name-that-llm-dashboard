@@ -503,9 +503,13 @@ def main():
         {"version": "NTL 0740", "score": 0.729, "date": "11-29", "tag": "0.729", "desc": "ozertuu 0.730+ (PB115 LR+LGB+RBF-SVC + alpha 0.55->0.65 ramp): 0.729着地"},
         {"version": "NTL 0741", "score": 0.729, "date": "11-29", "tag": "0.729", "desc": "0737 + dennis6886 Sibling Odds クリップ縮小 (±3.0->±2.5): 0.729"},
         {"version": "NTL 0742", "score": 0.730, "date": "11-29", "tag": "0.730 Tie", "desc": "0737 + mzishran V10 句読点衝突解決 (em-dash x curly quote): 0.730 (PBタイ)"},
-        {"version": "NTL 0743", "score": None, "date": "11-30", "tag": "Pending", "desc": "0739 (No-Em-Veto) + Sibling Odds ±2.5 クリップ (二重Private保険, 評価中)"},
-        {"version": "NTL 0744", "score": None, "date": "11-30", "tag": "Pending", "desc": "0742 + ozertuu v98 Non-GLM Sinkhorn (w=0.25, rho=0.50, mirror2切替, 評価中)"},
-        {"version": "NTL 0745", "score": None, "date": "11-30", "tag": "Pending", "desc": "0742 + mzishran V12 対立強度に応じた後半ランプ減衰 (mirror2切替, 評価中)"}
+        {"version": "NTL 0743", "score": 0.730, "date": "11-30", "tag": "0.730 Guard+", "desc": "0739 (No-Em-Veto) + Sibling Odds ±2.5 クリップ: 0.730 (PBタイ・Private保険最有力)"},
+        {"version": "NTL 0744", "score": 0.721, "date": "11-30", "tag": "Rejected", "desc": "0742 + ozertuu v98 Non-GLM Sinkhorn (w=0.25, rho=0.50): 0.721へ急落・棄却"},
+        {"version": "NTL 0745", "score": 0.729, "date": "11-30", "tag": "0.729", "desc": "0742 + mzishran V12 対立強度に応じた後半ランプ減衰 (mirror2切替): 0.729"},
+        {"version": "NTL 0746", "score": 0.729, "date": "12-01", "tag": "0.729", "desc": "0743 + flexonafft v54 Gemini 3.7 vs 3.8 Pair Expert: 0.729"},
+        {"version": "NTL 0747", "score": 0.725, "date": "12-01", "tag": "Rejected", "desc": "0743 + ozertuu v99 2-seed CPU stylometry_lgb (w=0.05): 0.725へ悪化・棄却"},
+        {"version": "NTL 0748", "score": 0.724, "date": "12-02", "tag": "Rejected", "desc": "0743 + dennis Mod-2 テスト時 4-neighbor sibling vote: 0.724へ悪化・棄却"},
+        {"version": "NTL 0749", "score": None, "date": "12-02", "tag": "Pending", "desc": "0741 + flexonafft v55 Holdout-Informed TypographyExceptions (評価中)"}
     ]
 
     # 4. Architecture comparison matrix
@@ -560,9 +564,13 @@ def main():
         {"version": "NTL 0740 (ozertuu)", "track": "Track 2", "score": "0.729", "data_pool": "ozertuu 0.730+ (LR+LGB+SVC)", "deberta": "comp_stack OFF + alpha 0.55->0.65", "pairwise_ab": "ATLAS V9", "sibling_style": "PB115 3モデル + Sibling Odds", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.729着地】Ref: 59078146"},
         {"version": "NTL 0741 (Clip2.5)", "track": "Track 1", "score": "0.729", "data_pool": "0737 + Sibling Clip +-2.5", "deberta": "comp_stack OFF + alpha 0.50->0.60", "pairwise_ab": "ATLAS V9", "sibling_style": "Sibling Odds clip +-2.5", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.729着地】Ref: 59094263"},
         {"version": "NTL 0742 (Conflict)", "track": "Track 1", "score": "0.730", "data_pool": "0737 + mzishran V10 Conflict", "deberta": "comp_stack OFF + alpha 0.50->0.60", "pairwise_ab": "ATLAS V9", "sibling_style": "em-dash x curly quote 調停", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.730 PBタイ】Ref: 59102632"},
-        {"version": "NTL 0743 (Guard+)", "track": "Track 1", "score": "Pending", "data_pool": "0739 + Sibling Clip +-2.5", "deberta": "comp_stack OFF + alpha 0.50->0.60", "pairwise_ab": "ATLAS V9", "sibling_style": "NoEm + Sibling Clip +-2.5", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【評価中】Ref: 59127761 (二重Private保険)"},
-        {"version": "NTL 0744 (Sinkhorn)", "track": "Track 2", "score": "Pending", "data_pool": "0742 + Non-GLM Sinkhorn", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "Non-GLM Sinkhorn (w=0.25, rho=0.50)", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35 + NG0.25", "highlight": "【評価中】Ref: 59132411 (ozertuu v98移植)"},
-        {"version": "NTL 0745 (V12Ramp)", "track": "Track 1", "score": "Pending", "data_pool": "0742 + V12 Disagreement Ramp", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "対立強度に応じた後半ランプ減衰", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【評価中】Ref: 59132417 (mzishran V12移植)"}
+        {"version": "NTL 0743 (Guard+)", "track": "Track 1", "score": "0.730", "data_pool": "0739 + Sibling Clip +-2.5", "deberta": "comp_stack OFF + alpha 0.50->0.60", "pairwise_ab": "ATLAS V9", "sibling_style": "NoEm + Sibling Clip +-2.5", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.730 PBタイ】Ref: 59127761 (二重Private保険最有力)"},
+        {"version": "NTL 0744 (Sinkhorn)", "track": "Track 2", "score": "0.721", "data_pool": "0742 + Non-GLM Sinkhorn", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "Non-GLM Sinkhorn (w=0.25, rho=0.50)", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35 + NG0.25", "highlight": "【棄却: 0.721】Ref: 59132411 (uniform寄せ不均衡悪化)"},
+        {"version": "NTL 0745 (V12Ramp)", "track": "Track 1", "score": "0.729", "data_pool": "0742 + V12 Disagreement Ramp", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "対立強度に応じた後半ランプ減衰", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.729着地】Ref: 59132417 (mirror2完走確認)"},
+        {"version": "NTL 0746 (PairExp)", "track": "Track 1", "score": "0.729", "data_pool": "0743 + Gemini 3.7/3.8 Pair Expert", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "NoEm + Clip +-2.5 + Pair Expert", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.729着地】Ref: 59179835 (Open Pool v20下完走)"},
+        {"version": "NTL 0747 (StyLGB)", "track": "Track 2", "score": "0.725", "data_pool": "0743 + CPU stylometry_lgb (0.05)", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "未較正LGBM 5%ブレンド", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【棄却: 0.725】Ref: 59179837 (ozertuu v99路線悪化)"},
+        {"version": "NTL 0748 (4-Neigh)", "track": "Track 2", "score": "0.724", "data_pool": "0743 + 4-neighbor sibling vote", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "テスト時近傍投票 (GPT/Gemini)", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【棄却: 0.724】Ref: 59203186 (近傍誤補正により悪化)"},
+        {"version": "NTL 0749 (v55Guard)", "track": "Track 1", "score": "Pending", "data_pool": "0741 + v55 TypographyExceptions", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "スペースなしem/Sonnet5例外化", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【評価中】Ref: 59229416 (flexonafft v55移植)"}
     ]
 
     # 5. Extract Markdown Reports
