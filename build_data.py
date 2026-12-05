@@ -509,7 +509,9 @@ def main():
         {"version": "NTL 0746", "score": 0.729, "date": "12-01", "tag": "0.729", "desc": "0743 + flexonafft v54 Gemini 3.7 vs 3.8 Pair Expert: 0.729"},
         {"version": "NTL 0747", "score": 0.725, "date": "12-01", "tag": "Rejected", "desc": "0743 + ozertuu v99 2-seed CPU stylometry_lgb (w=0.05): 0.725へ悪化・棄却"},
         {"version": "NTL 0748", "score": 0.724, "date": "12-02", "tag": "Rejected", "desc": "0743 + dennis Mod-2 テスト時 4-neighbor sibling vote: 0.724へ悪化・棄却"},
-        {"version": "NTL 0749", "score": None, "date": "12-02", "tag": "Pending", "desc": "0741 + flexonafft v55 Holdout-Informed TypographyExceptions (評価中)"}
+        {"version": "NTL 0749", "score": 0.729, "date": "12-02", "tag": "0.729", "desc": "0741 + flexonafft v55 Holdout-Informed TypographyExceptions: 0.729"},
+        {"version": "NTL 0750", "score": 0.728, "date": "12-04", "tag": "0.728", "desc": "0743 + kozykappa Curly-Free GLM Queue: 0.728"},
+        {"version": "NTL 0751", "score": 0.723, "date": "12-04", "tag": "Rejected", "desc": "0743 + flexonafft Exp61 Paired Qwen Reader: 0.723へ悪化・棄却"}
     ]
 
     # 4. Architecture comparison matrix
@@ -570,7 +572,9 @@ def main():
         {"version": "NTL 0746 (PairExp)", "track": "Track 1", "score": "0.729", "data_pool": "0743 + Gemini 3.7/3.8 Pair Expert", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "NoEm + Clip +-2.5 + Pair Expert", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.729着地】Ref: 59179835 (Open Pool v20下完走)"},
         {"version": "NTL 0747 (StyLGB)", "track": "Track 2", "score": "0.725", "data_pool": "0743 + CPU stylometry_lgb (0.05)", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "未較正LGBM 5%ブレンド", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【棄却: 0.725】Ref: 59179837 (ozertuu v99路線悪化)"},
         {"version": "NTL 0748 (4-Neigh)", "track": "Track 2", "score": "0.724", "data_pool": "0743 + 4-neighbor sibling vote", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "テスト時近傍投票 (GPT/Gemini)", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【棄却: 0.724】Ref: 59203186 (近傍誤補正により悪化)"},
-        {"version": "NTL 0749 (v55Guard)", "track": "Track 1", "score": "Pending", "data_pool": "0741 + v55 TypographyExceptions", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "スペースなしem/Sonnet5例外化", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【評価中】Ref: 59229416 (flexonafft v55移植)"}
+        {"version": "NTL 0749 (v55Guard)", "track": "Track 1", "score": "0.729", "data_pool": "0741 + v55 TypographyExceptions", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "スペースなしem/Sonnet5例外化", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.729着地】Ref: 59229416 (flexonafft v55移植)"},
+        {"version": "NTL 0750 (CurlyFree)", "track": "Track 1", "score": "0.728", "data_pool": "0743 + Curly-Free GLM Queue", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "NoEm + Clip +-2.5 + Curly後回し", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【0.728着地】Ref: 59331740 (kozykappa移植)"},
+        {"version": "NTL 0751 (PairedQ8)", "track": "Track 2", "score": "0.723", "data_pool": "0743 + Exp61 Paired Qwen Reader", "deberta": "comp_stack OFF + mirror2", "pairwise_ab": "ATLAS V9", "sibling_style": "Q8v5残差ヘッド補正", "atlas_margin": "0.35", "sinkhorn": "0.30 / Mix 0.35", "highlight": "【棄却: 0.723】Ref: 59331747 (転移ヘッド不適合により悪化)"}
     ]
 
     # 5. Extract Markdown Reports

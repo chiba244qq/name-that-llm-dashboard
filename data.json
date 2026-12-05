@@ -1,51 +1,29 @@
 {
-  "updated_at": "2026-12-02 09:35:35 JST",
+  "updated_at": "2026-12-05 18:25:25 JST",
   "competition": {
     "name": "Name That LLM",
-    "total_teams": 7681,
-    "my_rank": 172,
+    "total_teams": 8162,
+    "my_rank": 200,
     "my_score": 0.73,
     "medal": "Silver",
-    "top_percent": 2.24,
-    "gold_cutoff": 0.774,
+    "top_percent": 2.45,
+    "gold_cutoff": 0.78,
     "silver_cutoff": 0.73,
-    "silver_rank_cutoff": 384,
+    "silver_rank_cutoff": 408,
     "bronze_cutoff": 0.729,
-    "bronze_rank_cutoff": 768,
-    "quota_remaining": 4,
+    "bronze_rank_cutoff": 816,
+    "quota_remaining": 5,
     "clusters": {
-      "ge_0698": 2315,
-      "ge_0700": 2299,
-      "ge_0702": 2211,
-      "ge_0705": 1958,
-      "ge_0710": 1882,
-      "ge_0750": 48
+      "ge_0698": 2691,
+      "ge_0700": 2678,
+      "ge_0702": 2591,
+      "ge_0705": 2360,
+      "ge_0710": 2279,
+      "ge_0750": 50
     }
   },
-  "running_submission": {
-    "ref": 59229416,
-    "version": "NTL 0749",
-    "track": "Baseline / Pipeline",
-    "description": "NTL 0749 (Cand B): 0741 (0737+Clip2.5) + flexonafft v55 Holdout-Informed TypographyExceptions",
-    "params": "NTL 0749 (Cand B): 0741 (0737+Clip2.5) + flexonafft v55 Holdout-Informed TypographyExceptions",
-    "submitted_at": "2026-12-02 09:30:10",
-    "status": "PENDING",
-    "target_score": "0.705+ (Silver Cliff)",
-    "estimated_completion": "~8-9h from submit"
-  },
-  "active_runs": [
-    {
-      "ref": 59229416,
-      "version": "NTL 0749",
-      "track": "Baseline / Pipeline",
-      "description": "NTL 0749 (Cand B): 0741 (0737+Clip2.5) + flexonafft v55 Holdout-Informed TypographyExceptions",
-      "params": "NTL 0749 (Cand B): 0741 (0737+Clip2.5) + flexonafft v55 Holdout-Informed TypographyExceptions",
-      "submitted_at": "2026-12-02 09:30:10",
-      "status": "PENDING",
-      "target_score": "0.705+ (Silver Cliff)",
-      "estimated_completion": "~8-9h from submit"
-    }
-  ],
+  "running_submission": null,
+  "active_runs": [],
   "timeline": [
     {
       "version": "V28",
@@ -533,18 +511,46 @@
     },
     {
       "version": "NTL 0749",
-      "score": null,
+      "score": 0.729,
       "date": "12-02",
-      "tag": "Pending",
-      "desc": "0741 + flexonafft v55 Holdout-Informed TypographyExceptions (評価中)"
+      "tag": "0.729",
+      "desc": "0741 + flexonafft v55 Holdout-Informed TypographyExceptions: 0.729"
+    },
+    {
+      "version": "NTL 0750",
+      "score": 0.728,
+      "date": "12-04",
+      "tag": "0.728",
+      "desc": "0743 + kozykappa Curly-Free GLM Queue: 0.728"
+    },
+    {
+      "version": "NTL 0751",
+      "score": 0.723,
+      "date": "12-04",
+      "tag": "Rejected",
+      "desc": "0743 + flexonafft Exp61 Paired Qwen Reader: 0.723へ悪化・棄却"
     }
   ],
   "submissions": [
     {
+      "ref": 59331747,
+      "date": "2026-12-04 13:15:30",
+      "status": "COMPLETE",
+      "score": 0.723,
+      "description": "NTL 0751 (Cand 2): 0743 (0.730 NoEm+Clip2.5) + flexonafft Exp61 Paired Qwen Reader"
+    },
+    {
+      "ref": 59331740,
+      "date": "2026-12-04 13:15:26",
+      "status": "COMPLETE",
+      "score": 0.728,
+      "description": "NTL 0750 (Cand 1): 0743 (0.730 NoEm+Clip2.5) + kozykappa Curly-Free GLM Queue"
+    },
+    {
       "ref": 59229416,
       "date": "2026-12-02 09:30:10",
-      "status": "PENDING",
-      "score": null,
+      "status": "COMPLETE",
+      "score": 0.729,
       "description": "NTL 0749 (Cand B): 0741 (0737+Clip2.5) + flexonafft v55 Holdout-Informed TypographyExceptions"
     },
     {
@@ -665,20 +671,6 @@
       "status": "COMPLETE",
       "score": 0.716,
       "description": "NTL 0731 (C-1 OOF Opt): 0730 (0.725) + --hybrid-alpha 0.0 (pure 18-class PB-115)"
-    },
-    {
-      "ref": 58917562,
-      "date": "2026-11-26 09:32:49",
-      "status": "COMPLETE",
-      "score": 0.725,
-      "description": "NTL 0730 (A+B): Rohan 0.725 (LumiBee 0.724 + Sibling Odds on 40% coverage)"
-    },
-    {
-      "ref": 58917092,
-      "date": "2026-11-26 09:21:24",
-      "status": "COMPLETE",
-      "score": 0.724,
-      "description": "NTL 0729 (A): LumiBee 0.724 (marginal_logodds + alpha 0.35 + max_cover 0.40 + joint typo)"
     }
   ],
   "architecture_matrix": [
@@ -1357,14 +1349,38 @@
     {
       "version": "NTL 0749 (v55Guard)",
       "track": "Track 1",
-      "score": "Pending",
+      "score": "0.729",
       "data_pool": "0741 + v55 TypographyExceptions",
       "deberta": "comp_stack OFF + mirror2",
       "pairwise_ab": "ATLAS V9",
       "sibling_style": "スペースなしem/Sonnet5例外化",
       "atlas_margin": "0.35",
       "sinkhorn": "0.30 / Mix 0.35",
-      "highlight": "【評価中】Ref: 59229416 (flexonafft v55移植)"
+      "highlight": "【0.729着地】Ref: 59229416 (flexonafft v55移植)"
+    },
+    {
+      "version": "NTL 0750 (CurlyFree)",
+      "track": "Track 1",
+      "score": "0.728",
+      "data_pool": "0743 + Curly-Free GLM Queue",
+      "deberta": "comp_stack OFF + mirror2",
+      "pairwise_ab": "ATLAS V9",
+      "sibling_style": "NoEm + Clip +-2.5 + Curly後回し",
+      "atlas_margin": "0.35",
+      "sinkhorn": "0.30 / Mix 0.35",
+      "highlight": "【0.728着地】Ref: 59331740 (kozykappa移植)"
+    },
+    {
+      "version": "NTL 0751 (PairedQ8)",
+      "track": "Track 2",
+      "score": "0.723",
+      "data_pool": "0743 + Exp61 Paired Qwen Reader",
+      "deberta": "comp_stack OFF + mirror2",
+      "pairwise_ab": "ATLAS V9",
+      "sibling_style": "Q8v5残差ヘッド補正",
+      "atlas_margin": "0.35",
+      "sinkhorn": "0.30 / Mix 0.35",
+      "highlight": "【棄却: 0.723】Ref: 59331747 (転移ヘッド不適合により悪化)"
     }
   ],
   "local_verification": {
